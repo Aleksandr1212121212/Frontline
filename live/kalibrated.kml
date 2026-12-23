@@ -3,9 +3,169 @@
   <Document>
     <name>Kalibrated Map 2.0</name>
     <description>Kalibrated Maps is developed by (https://x.com/squatsons) ). It was created with the aim of providing a publicly available but accurate control map of Ukraine. The map is updated based on confirmed information  but it is still under development and may have some mistakes. </description>
-    <Style id="icon-1899-FF5252-nodesc-normal">
+    <Style id="icon-1571-FFD600-nodesc-normal">
       <IconStyle>
-        <color>ff5252ff</color>
+        <color>ff00d6ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1571-FFD600-nodesc-highlight">
+      <IconStyle>
+        <color>ff00d6ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1571-FFD600-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1571-FFD600-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1571-FFD600-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1571-FFEA00-nodesc-normal">
+      <IconStyle>
+        <color>ff00eaff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1571-FFEA00-nodesc-highlight">
+      <IconStyle>
+        <color>ff00eaff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1571-FFEA00-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1571-FFEA00-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1571-FFEA00-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1748-C2185B-nodesc-normal">
+      <IconStyle>
+        <color>ff5b18c2</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1748-C2185B-nodesc-highlight">
+      <IconStyle>
+        <color>ff5b18c2</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1748-C2185B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1748-C2185B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1748-C2185B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1750-E65100-nodesc-normal">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1750-E65100-nodesc-highlight">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1750-E65100-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1750-E65100-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1750-E65100-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-C2185B-nodesc-normal">
+      <IconStyle>
+        <color>ff5b18c2</color>
         <scale>1</scale>
         <Icon>
           <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
@@ -19,9 +179,9 @@
         <text><![CDATA[<h3>$[name]</h3>]]></text>
       </BalloonStyle>
     </Style>
-    <Style id="icon-1899-FF5252-nodesc-highlight">
+    <Style id="icon-1899-C2185B-nodesc-highlight">
       <IconStyle>
-        <color>ff5252ff</color>
+        <color>ff5b18c2</color>
         <scale>1</scale>
         <Icon>
           <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
@@ -35,14 +195,14 @@
         <text><![CDATA[<h3>$[name]</h3>]]></text>
       </BalloonStyle>
     </Style>
-    <StyleMap id="icon-1899-FF5252-nodesc">
+    <StyleMap id="icon-1899-C2185B-nodesc">
       <Pair>
         <key>normal</key>
-        <styleUrl>#icon-1899-FF5252-nodesc-normal</styleUrl>
+        <styleUrl>#icon-1899-C2185B-nodesc-normal</styleUrl>
       </Pair>
       <Pair>
         <key>highlight</key>
-        <styleUrl>#icon-1899-FF5252-nodesc-highlight</styleUrl>
+        <styleUrl>#icon-1899-C2185B-nodesc-highlight</styleUrl>
       </Pair>
     </StyleMap>
     <Style id="line-0288D1-2508-nodesc-normal">
@@ -919,44 +1079,6 @@
         <styleUrl>#poly-7CB342-2767-87-nodesc-highlight</styleUrl>
       </Pair>
     </StyleMap>
-    <Style id="poly-A1C2FA-3380-120-nodesc-normal">
-      <LineStyle>
-        <color>fffac2a1</color>
-        <width>3.38</width>
-      </LineStyle>
-      <PolyStyle>
-        <color>78fac2a1</color>
-        <fill>1</fill>
-        <outline>1</outline>
-      </PolyStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
-    </Style>
-    <Style id="poly-A1C2FA-3380-120-nodesc-highlight">
-      <LineStyle>
-        <color>fffac2a1</color>
-        <width>5.07</width>
-      </LineStyle>
-      <PolyStyle>
-        <color>78fac2a1</color>
-        <fill>1</fill>
-        <outline>1</outline>
-      </PolyStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
-    </Style>
-    <StyleMap id="poly-A1C2FA-3380-120-nodesc">
-      <Pair>
-        <key>normal</key>
-        <styleUrl>#poly-A1C2FA-3380-120-nodesc-normal</styleUrl>
-      </Pair>
-      <Pair>
-        <key>highlight</key>
-        <styleUrl>#poly-A1C2FA-3380-120-nodesc-highlight</styleUrl>
-      </Pair>
-    </StyleMap>
     <Style id="poly-F57C00-3661-112-nodesc-normal">
       <LineStyle>
         <color>ff007cf5</color>
@@ -1681,49 +1803,6 @@
     </StyleMap>
     <Folder>
       <name>Ukrainian advances</name>
-      <Placemark>
-        <name>Polygon 19</name>
-        <styleUrl>#poly-A1C2FA-3380-120-nodesc</styleUrl>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>
-                35.7587323,47.5435248,0
-                35.7688117,47.551962,0
-                35.7837462,47.5511124,0
-                35.7959342,47.5536227,0
-                35.797193,47.5600329,0
-                35.8013701,47.5686815,0
-                35.809381,47.5673689,0
-                35.818994,47.5638941,0
-                35.831182,47.5695695,0
-                35.8413673,47.5711909,0
-                35.8581901,47.5706505,0
-                35.8591196,47.5722216,0
-                35.8379221,47.5820023,0
-                35.8296815,47.584139,0
-                35.8179793,47.5864207,0
-                35.8164027,47.5803067,0
-                35.8146234,47.5779202,0
-                35.8093506,47.5788067,0
-                35.8052796,47.5754083,0
-                35.7988393,47.5781512,0
-                35.7934849,47.5782284,0
-                35.7863701,47.5828595,0
-                35.7825498,47.5834767,0
-                35.7717773,47.5814882,0
-                35.7603204,47.5717408,0
-                35.7698082,47.5651455,0
-                35.7647663,47.5608345,0
-                35.7559491,47.5561756,0
-                35.7468977,47.5499423,0
-                35.7587323,47.5435248,0
-              </coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
     </Folder>
     <Folder>
       <name>Confirmed Russian advances</name>
@@ -2058,25 +2137,16 @@
                 35.7572406,47.5346421,0
                 35.7599226,47.5394245,0
                 35.7587323,47.5435248,0
-                35.7468977,47.5499423,0
-                35.7559491,47.5561756,0
-                35.7647663,47.5608345,0
-                35.7698082,47.5651455,0
-                35.7603204,47.5717408,0
-                35.7717773,47.5814882,0
-                35.7825498,47.5834767,0
-                35.7863701,47.5828595,0
-                35.7879587,47.5816633,0
-                35.7934849,47.5782284,0
-                35.7988393,47.5781512,0
-                35.8031956,47.5763757,0
-                35.8052796,47.5754083,0
-                35.8093506,47.5788067,0
-                35.8146234,47.5779202,0
-                35.8164027,47.5803067,0
-                35.8179793,47.5864207,0
-                35.8296815,47.584139,0
-                35.8379221,47.5820023,0
+                35.7688117,47.551962,0
+                35.7706141,47.5550515,0
+                35.7759356,47.5620794,0
+                35.7894682,47.5676778,0
+                35.8013701,47.5686815,0
+                35.809381,47.5673689,0
+                35.818994,47.5638941,0
+                35.831182,47.5695695,0
+                35.8413673,47.5711909,0
+                35.8581901,47.5706505,0
                 35.8591196,47.5722216,0
                 35.866814,47.5747208,0
                 35.8737374,47.5754661,0
@@ -11953,13 +12023,10 @@
       </Placemark>
     </Folder>
     <Folder>
-      <name>Russian Incursion</name>
-    </Folder>
-    <Folder>
-      <name>Untitled layer</name>
+      <name>Bridge Damaged</name>
       <Placemark>
         <name>South bridge</name>
-        <styleUrl>#icon-1899-FF5252-nodesc</styleUrl>
+        <styleUrl>#icon-1748-C2185B-nodesc</styleUrl>
         <Point>
           <coordinates>
             30.5938363,50.3945807,0
@@ -11967,11 +12034,104 @@
         </Point>
       </Placemark>
       <Placemark>
+        <name>DHPP Bridge out</name>
+        <styleUrl>#icon-1748-C2185B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            35.0858394,47.8696872,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Railway bridge</name>
+        <styleUrl>#icon-1748-C2185B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            35.084227,47.8454618,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Point 4</name>
+        <styleUrl>#icon-1748-C2185B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            32.0601078,49.4941959,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
         <name>Northern Bridge</name>
-        <styleUrl>#icon-1899-FF5252-nodesc</styleUrl>
+        <styleUrl>#icon-1748-C2185B-nodesc</styleUrl>
         <Point>
           <coordinates>
             30.5390712,50.4916217,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Darnytskyi</name>
+        <styleUrl>#icon-1748-C2185B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            30.5819711,50.41473,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Podilskyi</name>
+        <styleUrl>#icon-1748-C2185B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            30.5337501,50.4730296,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bridge out</name>
+        <styleUrl>#icon-1748-C2185B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            35.08643,47.8427543,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kremenchuk</name>
+        <styleUrl>#icon-1899-C2185B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            33.4240942,49.0516734,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Car bombing</name>
+        <styleUrl>#icon-1571-FFD600-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            30.5190092,50.4434022,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Car bombing</name>
+        <styleUrl>#icon-1571-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            30.5194627,50.4628788,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Serbian Munitions plant</name>
+        <styleUrl>#icon-1750-E65100-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            20.4484789,44.8151816,0
           </coordinates>
         </Point>
       </Placemark>
